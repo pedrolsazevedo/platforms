@@ -52,7 +52,7 @@ target "oraclelinux" {
   dockerfile = "build/Dockerfile.ubi"
   tags       = ["${DOCKER_USER}/oraclelinux:${VERSION}", "${DOCKER_USER}/oraclelinux:latest"]
   args = {
-    BASE_IMAGE = "oraclelinux:10@sha256:2f145af52abf6ee5be815b35751c65dc1531a4c709904c4fd7f72b23fdbc5015"
+    BASE_IMAGE = "oraclelinux:10@sha256:4cb79926704d177d6f4899be9f80a31589d724cc4590404b05fc76cccf65850f"
   }
 }
 
