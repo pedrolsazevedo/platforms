@@ -1,4 +1,4 @@
-ARG BASE_IMAGE=redhat/ubi9:latest@sha256:25a147defd01e19674714f55d17538c8dbe55d8c305fa157ecc3f9c8977b05b6
+ARG BASE_IMAGE=redhat/ubi9:latest@sha256:7e9e550cff08de263c70e4808b5d93d3cc9efd371e23e5ef2700919896696609
 FROM ${BASE_IMAGE}
 
 RUN dnf update -y && \

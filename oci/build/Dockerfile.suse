@@ -1,4 +1,4 @@
-FROM opensuse/tumbleweed:latest@sha256:52696090fefe79733b145cbe73af11f340c1138f7c62f955764a28fb322eee99
+FROM opensuse/tumbleweed:latest@sha256:5f17437a9fade81a4a216cacf1996430daf83d62ea1bd55ed290bac0f5dff7ac
 
 RUN zypper refresh && zypper update -y && \
     zypper install -y \
